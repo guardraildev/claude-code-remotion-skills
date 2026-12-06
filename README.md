@@ -2,7 +2,7 @@
 
 Remotion's official skills installed into a blank Remotion project, then the same prompt sent to Claude Code with `claude -p`, three runs per setup. The question: does Claude Code open the skill, and does the video change?
 
-Video walkthrough: (link added after upload)
+Video walkthrough: https://youtu.be/vvZPFmRbPR8
 
 ## Results
 
